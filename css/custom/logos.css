@@ -1,0 +1,66 @@
+.img-group {
+  display: flex;
+
+}
+
+.img-gog-sub {
+  height: 60px;
+  width: 40px;
+  margin-left: 10px;
+}
+
+.img-gidm-sub {
+  height: 60px;
+  width: 60px;
+  margin: 0 10;
+}
+
+.img-g20-sub {
+  height: 60px;
+  width: 60px;
+  margin: 0;
+}
+
+.sac-logo-sub {
+  height: 60px;
+  width: 60px;
+  margin: 0 10;
+}
+
+.isro-logo {
+  height: 60px;
+  width: 70px;
+  margin: 0;
+}
+
+.rightside-logo {
+  max-width: 100px;
+  margin: 5px;
+  margin-right: 150px;
+
+}
+
+.sub-heading {
+
+  display: block;
+
+  font-size: 14px;
+
+  /* color: #6610f2; */
+
+}
+
+body {
+  overflow: hidden;
+}
+
+
+
+.vedas-logo {
+  height: 60px;
+  width: 60px;
+  z-index: 5;
+  position: fixed;
+  top: 180px;
+  left: 50px;
+}
